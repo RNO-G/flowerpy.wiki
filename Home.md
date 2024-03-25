@@ -20,7 +20,7 @@ Various LEDs should come on/off when toggled
 
 The current draw of the FLOWER can be monitored using the #MONITOR command from this portal
 
-Once powered, the FLOWER can be setup simply by running ~/flowerpy/setup_board.sh.
+Once powered, the FLOWER can be setup simply by running ~/flowerpy/setup_board.py.
 This configures the on-board PLLs, ADCs, and does some minimal processing of a test-pulse to align the ADC data streams. There is an indication of a successful setup, and then the board can be use to acquire data and build triggers
 
 
