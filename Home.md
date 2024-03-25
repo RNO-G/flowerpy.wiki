@@ -1,6 +1,6 @@
 A quick tutorial on operating the FLOWER board with an Ice-Controller board
 
-The photo below shows items shipped to Uppsala University, December 2024. 
+The photo below shows items shipped to Uppsala University, December, 2023. 
 The controller board is powered over a 6-pin molex connector-cable assembly. This should be hooked into a suitable bench-top power supply, at typical 'battery' voltages (24-32V, at least 1A capable) 
 
 In this setup the FLOWER is powered directly by the Controller board, which generates a 5V rail on-board. This power is distributed to the FLOWER over a 4-pin molex connector-cable assembly, as pictured.
