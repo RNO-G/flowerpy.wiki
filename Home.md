@@ -10,8 +10,10 @@ A data connection is required, as well, as pictured over the mini-SAS cable. Use
 Once hooked up, the Beaglebone Black on the Controller can be hooked into a network and accessed over SSH with the standard RNO-G login credentials
 
 Power can be enabled/disabled to the FLOWER board by using the controller-console. See ~/rno-g-BBB-scripts/uart/ for the exe file.
-This is the command:
+These are the commands:
+
 #LOWTHRESH-ON
+
 #LOWTHRESH-OFF
 
 Various LEDs should come on/off when toggled
